@@ -309,7 +309,8 @@ chart.add_data(data_ref, titles_from_data=True)
 chart.set_categories(cats_ref)
 
 # --- ADVANCED PREMIUM STYLING ---
-s1 = chart.series[0]
+series_list = list(chart.series)
+s1 = series_list[0]
 s1.graphicalProperties.line.solidFill = "1F497D" # Navy Blue
 s1.graphicalProperties.line.width = 38100       # 3 pt thickness
 s1.marker.symbol = "circle"
@@ -318,7 +319,7 @@ s1.marker.graphicalProperties.solidFill = "1F497D"
 s1.marker.graphicalProperties.line.solidFill = "1F497D"
 s1.smooth = True
 
-s2 = chart.series[1]
+s2 = series_list[1]
 s2.graphicalProperties.line.solidFill = "E67E22" # Accent Orange
 s2.graphicalProperties.line.width = 38100       # 3 pt thickness
 s2.marker.symbol = "square"
