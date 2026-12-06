@@ -494,7 +494,7 @@ def add_native_chart_sheet(sheet_title, data_ws, chart_title, min_col_data, max_
     chart.set_categories(cats_ref)
     
     for idx, (name, color) in enumerate(series_names_colors):
-        s = chart.series[idx]
+        s = list(chart.series)[idx]
         s.graphicalProperties.line.solidFill = color
         s.graphicalProperties.line.width = 38100  # 3 pt
         s.marker.symbol = "circle" if idx == 0 else "square"
