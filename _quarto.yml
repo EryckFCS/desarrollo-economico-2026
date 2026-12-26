@@ -27,6 +27,3 @@ format:
   pdf:
     documentclass: scrartcl
     number-sections: true
-
-metadata-files:
-  - style/custom.yml

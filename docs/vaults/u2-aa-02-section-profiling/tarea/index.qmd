@@ -9,7 +9,7 @@ format:
     toc-depth: 3
     code-fold: true
     theme: cosmo
-    self-contained: true
+    embed-resources: true
   pdf:
     pdf-engine: xelatex
     toc: true
@@ -35,7 +35,7 @@ format:
   docx:
     toc: false
     number-sections: true
-    reference-doc: "/home/erick-fcs/Documentos/universidad/07_Ciclo/septimo_ciclo/economic_development/docs/writing/templates/Plantilla_presentacion_trabajos.docx"
+    reference-doc: "../../../writing/templates/Plantilla_presentacion_trabajos.docx"
 crossref:
   tbl-title: Tabla
   fig-title: Figura
@@ -262,7 +262,7 @@ La @tbl-comparativa-indicadores muestra los valores oficiales históricos para a
 
 *\*Nota: Los valores de IHDI para 2000 y 2005 se estiman en base al año inicial disponible (2010) debido a la fecha de lanzamiento oficial del indicador.*
 
-El libro de Excel completo que contiene todos los cálculos dinámicos de soporte se encuentra en [comparative_hdi_expanded_20y.xlsx](file:///home/erick-fcs/Documentos/universidad/07_Ciclo/septimo_ciclo/economic_development/docs/vaults/u2-aa-02-section-profiling/tarea/data/processed/comparative_hdi_expanded_20y.xlsx).
+El libro de Excel completo que contiene todos los cálculos dinámicos de soporte se encuentra en [comparative_hdi_expanded_20y.xlsx](data/processed/comparative_hdi_expanded_20y.xlsx).
 
 ---
 

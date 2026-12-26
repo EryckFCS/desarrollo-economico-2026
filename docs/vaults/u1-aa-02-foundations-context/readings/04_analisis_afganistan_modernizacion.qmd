@@ -7,7 +7,7 @@ lang: es-ES
 assignment: "Análisis de Caso: Modernización"
 professor: "Econ. Johanna Magaly Alvarado Espejo"
 submission_date: "2026-04-21"
-bibliography: /home/erick-fcs/Documentos/universidad/07_Ciclo/septimo_ciclo/economic_development/references.bib
+bibliography: ../../../../bibliography/references.bib
 nocite: "@poullada1973reform, @gregorian1969emergence, @rostow1960stages, @smelser1963mechanisms, @coleman1965education"
 ---
 
